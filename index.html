@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>axiomatic — zainuldaffa.e</title>
+  <meta name="description" content="Blog aggregator untuk ennuizie.blogspot.com — otomatis menampilkan posting terbaru di GitHub Pages." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="brand">
+        <div class="avatar" aria-hidden="true">Z</div>
+        <div>
+          <h1 class="title">axiomatic</h1>
+          <p class="byline">by <strong>zainuldaffa.e</strong> • sinkron otomatis dari
+            <a href="https://ennuizie.blogspot.com" target="_blank" rel="noopener">ennuizie.blogspot.com</a>
+          </p>
+        </div>
+      </div>
+
+      <nav class="toolbar">
+        <input id="searchBox" type="search" placeholder="Cari judul atau label…" aria-label="Cari" />
+        <select id="labelFilter" aria-label="Filter label">
+          <option value="">Semua label</option>
+        </select>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="status" class="status">Memuat posting…</section>
+    <section id="posts" class="grid"></section>
+
+    <div id="pagination" class="pagination">
+      <button id="prevBtn" disabled>‹ Prev</button>
+      <span id="pageInfo">Halaman 1</span>
+      <button id="nextBtn" disabled>Next ›</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> axiomatic — Dibangun dengan HTML/CSS/JS, host di GitHub Pages. Terhubung ke Blogger via feed JSON.</p>
+    </div>
+  </footer>
+
+  <script>
+    // tahun footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
